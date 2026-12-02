@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+
+if [ "${COMP5700_SKIP_PULL_HOOK:-0}" != 1 ]; then
+    exec sh .githooks/run-tests
+fi

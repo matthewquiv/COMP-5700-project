@@ -1,0 +1,20 @@
+#!/bin/sh
+set -eu
+
+if [ -n "${COMP5700_TEST_PYTHON:-}" ]; then
+    python_cmd=$COMP5700_TEST_PYTHON
+elif [ -x .venv/Scripts/python.exe ]; then
+    python_cmd=.venv/Scripts/python.exe
+elif [ -x .venv/bin/python ]; then
+    python_cmd=.venv/bin/python
+elif command -v python3 >/dev/null 2>&1; then
+    python_cmd=python3
+else
+    python_cmd=python
+fi
+
+status=0
+for task in task1 task2 task3; do
+    "$python_cmd" -m unittest discover -s "$task" -v || status=1
+done
+exit "$status"

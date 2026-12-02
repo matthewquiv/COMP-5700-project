@@ -10,3 +10,5 @@ task2-output/
 task3-output/
 build/
 dist/
+project-output/
+/COMP-5700-project.spec
