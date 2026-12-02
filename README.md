@@ -1,4 +1,4 @@
-# Docker CIS Benchmark Comparison
+# COMP-5700 Project
 
 This course project extracts Docker CIS recommendation mappings with Google Gemma 3 1B IT, compares two benchmark versions, and uses Hadolint to scan Dockerfiles.
 
