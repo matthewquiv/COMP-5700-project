@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.pdf
+*.zip
+*.exe
+task1-output*/
+task2-output/
+task3-output/
+build/
+dist/
