@@ -1,0 +1,2 @@
+FilePath,DefaultSeverity,RULEID,COUNT
+aspnet-mssql/app/aspnetapp/Dockerfile,info,DL3059,1
